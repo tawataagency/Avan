@@ -1,11 +1,39 @@
-<div align="center">
+# فروشگاه اینترنتی آوان (Avan Girls Clothes)
 
-<img width="1200" height="475" alt="GHBanner" src="https://github.com/user-attachments/assets/0aa67016-6eaf-458a-adb2-6e31a0763ed6" />
+نسخه اختصاصی‌شده رابط فروشگاه اینترنتی **آوان (Avan)** برای عرضه انواع لباس مهمانی و مجلسی دخترانه، پیراهن‌های شیک و لباس‌های مناسب جشن، تولد و مراسم خاص در سایزهای **۳ ماه تا ۱۵ سال**، با امکان خرید حضوری در اصفهان و ارسال به سراسر ایران.
 
-  <h1>Built with AI Studio</h2>
+---
 
-  <p>The fastest path from prompt to production with Gemini.</p>
+## اطلاعات برند و فروشگاه
 
-  <a href="https://aistudio.google.com/apps">Start building</a>
+- **نام برند**: آوان (`Avan`)
+- **آدرس شعبه حضوری**: اصفهان، چهارباغ بالا، مجتمع تجاری پارک، طبقه منفی دو، پلاک ۲۴۲
+- **شماره تماس**: ۰۹۱۳۶۶۰۱۸۸۸
+- **محدوده ارسال**: سراسر ایران
+- **هویت مرکزی**: تمام اطلاعات برند، شعار، پالت رنگ استخراج‌شده از لوگو و کلیدهای `localStorage` (`avan_*`) در فایل `src/data/brand.ts` قرار دارند.
 
-</div>
+---
+
+## اجرا و بیلد محلی
+
+```bash
+npm ci
+npm run dev
+```
+
+بررسی تایپ‌ها و ساخت خروجی تولید در پوشه `dist/`:
+
+```bash
+npm run typecheck
+npm run build
+```
+
+آزمایش بیلد زیرمسیر (مشابه انتشار روی GitHub Pages):
+
+```bash
+npm run build -- --base "/preview-test/"
+```
+
+---
+
+> پیش‌نمایش طراحی فروشگاه آوان؛ محصولات، قیمت‌ها و موجودی درج‌شده نمونه هستند.

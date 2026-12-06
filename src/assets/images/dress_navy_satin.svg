@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 600" fill="none">
+  <rect width="600" height="600" fill="#FAF6F7"/>
+  <ellipse cx="300" cy="525" rx="135" ry="18" fill="#1E293B" fill-opacity="0.08"/>
+  <defs>
+    <linearGradient id="navyBodice" x1="240" y1="115" x2="360" y2="265" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#1E3A5F"/>
+      <stop offset="100%" stop-color="#142642"/>
+    </linearGradient>
+    <linearGradient id="navySkirt" x1="160" y1="265" x2="440" y2="505" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#223F68"/>
+      <stop offset="55%" stop-color="#193152"/>
+      <stop offset="100%" stop-color="#11223A"/>
+    </linearGradient>
+  </defs>
+  <!-- Wooden Hanger -->
+  <path d="M300 58 C300 44 316 42 316 54 C316 62 300 66 300 76" stroke="#A68246" stroke-width="4" stroke-linecap="round"/>
+  <path d="M210 118 L300 76 L390 118" stroke="#C5A367" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
+  <!-- Flutter Sleeves -->
+  <path d="M238 124 C205 130 190 162 206 186 L242 178 Z" fill="#1E3A5F" opacity="0.92"/>
+  <path d="M362 124 C395 130 410 162 394 186 L358 178 Z" fill="#1E3A5F" opacity="0.92"/>
+  <!-- Bodice -->
+  <path d="M242 118 C270 138 330 138 358 118 L368 175 L344 256 L256 256 L232 175 Z" fill="url(#navyBodice)"/>
+  <!-- Pleated Skirt -->
+  <path d="M256 266 L344 266 L442 486 C380 506 220 506 158 486 Z" fill="url(#navySkirt)"/>
+  <!-- Satin Pleat Highlights -->
+  <path d="M276 268 L228 494" stroke="#36598A" stroke-width="2" opacity="0.55"/>
+  <path d="M300 268 L300 500" stroke="#36598A" stroke-width="2" opacity="0.55"/>
+  <path d="M324 268 L372 494" stroke="#36598A" stroke-width="2" opacity="0.55"/>
+  <!-- Satin Waistband & Bow -->
+  <rect x="252" y="248" width="96" height="20" rx="5" fill="#D4B475"/>
+  <path d="M300 258 C280 242 262 252 272 266 C280 274 294 264 300 258 Z" fill="#E3C78C"/>
+  <path d="M300 258 C320 242 338 252 328 266 C320 274 306 264 300 258 Z" fill="#E3C78C"/>
+  <path d="M294 266 L278 320 L292 316 L300 272 L308 316 L322 320 L306 266 Z" fill="#C7A35D"/>
+  <circle cx="300" cy="258" r="7" fill="#B58E47"/>
+</svg>

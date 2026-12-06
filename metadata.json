@@ -1,0 +1,8 @@
+{
+  "name": "آوان",
+  "description": "پیش‌نمایش فروشگاه اینترنتی آوان— فروش انواع لباس مهمانی و مجلسی دخترانه",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}

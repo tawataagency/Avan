@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 600" fill="none">
+  <rect width="600" height="600" fill="#FAF6F7"/>
+  <ellipse cx="300" cy="498" rx="140" ry="18" fill="#8C6B2F" fill-opacity="0.08"/>
+  <!-- Baby Dress Silhouette (3-24 months) -->
+  <path d="M240 155 C270 172 330 172 360 155 L356 235 L428 430 C355 454 245 454 172 430 L244 235 Z" fill="#FFFDF9" stroke="#E5D5C5" stroke-width="3"/>
+  <!-- Ruffle Collar -->
+  <path d="M236 156 C252 184 282 184 300 168 C318 184 348 184 364 156" fill="#F8E4E9" stroke="#E2B9C3" stroke-width="2"/>
+  <!-- Flutter Sleeves -->
+  <path d="M240 155 C212 162 200 188 214 206 L246 196 Z" fill="#F8E4E9"/>
+  <path d="M360 155 C388 162 400 188 386 206 L354 196 Z" fill="#F8E4E9"/>
+  <!-- Smocked Bodice Embroidery -->
+  <path d="M262 195 H338 M258 210 H342 M254 225 H346" stroke="#D9A7B3" stroke-width="2.5" stroke-dasharray="4 6" stroke-linecap="round"/>
+  <!-- Blush Ribbon Bow -->
+  <rect x="242" y="232" width="116" height="14" rx="5" fill="#D48499"/>
+  <circle cx="300" cy="239" r="6" fill="#B55A73"/>
+  <!-- Matching Baby Bloomer -->
+  <path d="M238 456 H362 L352 496 C332 504 316 490 300 490 C284 490 268 504 248 496 Z" fill="#FBEBEF" stroke="#E2B9C3" stroke-width="2"/>
+</svg>

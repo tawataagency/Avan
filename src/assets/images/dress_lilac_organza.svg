@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 600" fill="none">
+  <rect width="600" height="600" fill="#FAF6F7"/>
+  <ellipse cx="300" cy="522" rx="150" ry="19" fill="#4C1D95" fill-opacity="0.07"/>
+  <defs>
+    <linearGradient id="lilacTop" x1="240" y1="120" x2="360" y2="255" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#D8C2EC"/>
+      <stop offset="100%" stop-color="#B99AD8"/>
+    </linearGradient>
+    <linearGradient id="lilacTulle" x1="165" y1="255" x2="435" y2="495" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#E8DAFA"/>
+      <stop offset="50%" stop-color="#D4BCEE"/>
+      <stop offset="100%" stop-color="#BFA0E0"/>
+    </linearGradient>
+  </defs>
+  <!-- Hanger -->
+  <path d="M300 58 C300 44 316 42 316 54 C316 62 300 66 300 76" stroke="#A68246" stroke-width="4" stroke-linecap="round"/>
+  <path d="M214 118 L300 76 L386 118" stroke="#C5A367" stroke-width="7" stroke-linecap="round"/>
+  <!-- Ruffle Straps -->
+  <path d="M244 112 C226 112 222 145 236 168 L254 162 L258 122 Z" fill="#DFC9F5"/>
+  <path d="M356 112 C374 112 378 145 364 168 L346 162 L342 122 Z" fill="#DFC9F5"/>
+  <!-- Bodice -->
+  <path d="M254 122 C275 138 325 138 346 122 L352 248 L248 248 Z" fill="url(#lilacTop)"/>
+  <!-- Layered Organza Skirt -->
+  <path d="M248 256 L352 256 L455 478 C385 508 215 508 145 478 Z" fill="url(#lilacTulle)" opacity="0.92"/>
+  <path d="M222 332 C265 352 335 352 378 332" stroke="#FFFFFF" stroke-width="2.5" stroke-opacity="0.6" stroke-dasharray="6 4"/>
+  <path d="M188 408 C255 434 345 434 412 408" stroke="#FFFFFF" stroke-width="2.5" stroke-opacity="0.6" stroke-dasharray="6 4"/>
+  <!-- Waist Sash -->
+  <rect x="245" y="242" width="110" height="18" rx="6" fill="#9E7BBF"/>
+  <!-- Delicate Pearl Accents -->
+  <circle cx="282" cy="170" r="3" fill="#FFF8F0"/>
+  <circle cx="300" cy="176" r="3" fill="#FFF8F0"/>
+  <circle cx="318" cy="170" r="3" fill="#FFF8F0"/>
+</svg>

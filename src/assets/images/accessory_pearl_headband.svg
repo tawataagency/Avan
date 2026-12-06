@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 600" fill="none">
+  <rect width="600" height="600" fill="#FAF6F7"/>
+  <ellipse cx="300" cy="492" rx="150" ry="18" fill="#8C6B2F" fill-opacity="0.09"/>
+  <!-- Velvet Gift Box Base -->
+  <rect x="138" y="340" width="324" height="128" rx="22" fill="#F7E1E6" stroke="#DFB4BF" stroke-width="3"/>
+  <rect x="128" y="324" width="344" height="34" rx="12" fill="#FFFDFD" stroke="#DFB4BF" stroke-width="2.5"/>
+  <!-- Headband Arc -->
+  <path d="M188 292 C188 182 412 182 412 292" stroke="#B65B76" stroke-width="24" stroke-linecap="round"/>
+  <path d="M188 292 C188 182 412 182 412 292" stroke="#DFA7B7" stroke-width="10" stroke-linecap="round"/>
+  <!-- Pearls Along Headband -->
+  <circle cx="228" cy="222" r="8" fill="#FFFDF8" stroke="#C8A563" stroke-width="2"/>
+  <circle cx="262" cy="198" r="9" fill="#FFFDF8" stroke="#C8A563" stroke-width="2"/>
+  <circle cx="300" cy="190" r="10" fill="#FFFDF8" stroke="#C8A563" stroke-width="2"/>
+  <circle cx="338" cy="198" r="9" fill="#FFFDF8" stroke="#C8A563" stroke-width="2"/>
+  <circle cx="372" cy="222" r="8" fill="#FFFDF8" stroke="#C8A563" stroke-width="2"/>
+  <!-- Satin Bow Accent -->
+  <path d="M298 398 C258 370 232 390 248 416 C262 432 288 412 298 398 Z" fill="#C96D88"/>
+  <path d="M302 398 C342 370 368 390 352 416 C338 432 312 412 302 398 Z" fill="#C96D88"/>
+  <circle cx="300" cy="398" r="10" fill="#A64D69"/>
+</svg>

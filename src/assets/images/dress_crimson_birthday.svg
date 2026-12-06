@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 600" fill="none">
+  <rect width="600" height="600" fill="#FAF6F7"/>
+  <ellipse cx="300" cy="520" rx="145" ry="18" fill="#881337" fill-opacity="0.08"/>
+  <defs>
+    <linearGradient id="rubyBody" x1="220" y1="120" x2="380" y2="480" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#B93855"/>
+      <stop offset="55%" stop-color="#9A2641"/>
+      <stop offset="100%" stop-color="#7A1A31"/>
+    </linearGradient>
+  </defs>
+  <!-- Hanger -->
+  <path d="M300 58 C300 44 316 42 316 54 C316 62 300 66 300 76" stroke="#A68246" stroke-width="4" stroke-linecap="round"/>
+  <path d="M214 118 L300 76 L386 118" stroke="#C5A367" stroke-width="7" stroke-linecap="round"/>
+  <!-- Puff Sleeves -->
+  <ellipse cx="222" cy="158" rx="28" ry="34" fill="#A62D49"/>
+  <ellipse cx="378" cy="158" rx="28" ry="34" fill="#A62D49"/>
+  <!-- Dress Body -->
+  <path d="M244 122 C275 136 325 136 356 122 L352 248 L446 472 C365 498 235 498 154 472 L248 248 Z" fill="url(#rubyBody)"/>
+  <!-- Ivory Lace Collar -->
+  <path d="M254 120 C268 148 292 152 300 136 C308 152 332 148 346 120 C328 130 272 130 254 120 Z" fill="#FDF7EE" stroke="#E5D5BE" stroke-width="2"/>
+  <!-- Gold Waist Bow -->
+  <rect x="246" y="242" width="108" height="18" rx="5" fill="#D5B26E"/>
+  <path d="M300 251 C278 236 264 246 274 260 C282 268 294 258 300 251 Z" fill="#E6C98F"/>
+  <path d="M300 251 C322 236 336 246 326 260 C318 268 306 258 300 251 Z" fill="#E6C98F"/>
+  <circle cx="300" cy="251" r="6" fill="#B58E47"/>
+  <!-- Pleats -->
+  <path d="M272 265 L234 484" stroke="#681227" stroke-width="2" opacity="0.45"/>
+  <path d="M300 265 L300 492" stroke="#681227" stroke-width="2" opacity="0.45"/>
+  <path d="M328 265 L366 484" stroke="#681227" stroke-width="2" opacity="0.45"/>
+</svg>

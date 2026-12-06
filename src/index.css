@@ -1,0 +1,116 @@
+@import "tailwindcss";
+
+:root {
+  --brand-primary: #c24267;
+  --brand-primary-hover: #a83456;
+  --brand-primary-soft: rgba(217, 79, 118, 0.13);
+  --brand-secondary: #d94f76;
+  --brand-blush: #f8d6dc;
+  --brand-blush-border: #efaec0;
+  --brand-background: #fff4f7;
+  --brand-surface: #fffafc;
+  --brand-surface-alt: #fce3e9;
+  --brand-text: #4a1828;
+  --brand-muted: #8a4f62;
+  --brand-border: #f5cad6;
+  --brand-dark: #9e2f50;
+  --brand-dark-elevated: #b83b5e;
+}
+
+@layer base {
+  html {
+    font-family: "Vazirmatn", "IRANSansX", "Segoe UI", Tahoma, sans-serif;
+    background-color: var(--brand-background);
+    color: var(--brand-text);
+    scroll-behavior: smooth;
+    overflow-x: clip;
+  }
+
+  body {
+    background-color: var(--brand-background);
+    color: var(--brand-text);
+    overflow-x: clip;
+    margin: 0;
+  }
+
+  button,
+  a,
+  [role="button"] {
+    touch-action: manipulation;
+  }
+
+  :focus-visible {
+    outline: 2px solid var(--brand-primary);
+    outline-offset: 2px;
+  }
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+/* Hide scrollbars cleanly inside horizontal product/story carousels */
+.no-scrollbar {
+  scrollbar-width: none;
+  -ms-overflow-style: none;
+}
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+
+/* Subtle geometric background pattern flanking the hero banner */
+.hero-geo-pattern {
+  background-image: radial-gradient(circle at 1px 1px, rgba(194, 66, 103, 0.1) 1px, transparent 0);
+  background-size: 22px 22px;
+}
+
+/* Marquee keyframes for dual-row brand showcase */
+@keyframes marquee-ltr {
+  0% {
+    transform: translate3d(0, 0, 0);
+  }
+  100% {
+    transform: translate3d(-50%, 0, 0);
+  }
+}
+
+@keyframes marquee-rtl {
+  0% {
+    transform: translate3d(-50%, 0, 0);
+  }
+  100% {
+    transform: translate3d(0, 0, 0);
+  }
+}
+
+.animate-marquee-forward {
+  animation: marquee-ltr 36s linear infinite;
+}
+
+.animate-marquee-reverse {
+  animation: marquee-rtl 40s linear infinite;
+}
+
+.marquee-paused .animate-marquee-forward,
+.marquee-paused .animate-marquee-reverse {
+  animation-play-state: paused;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+
+  .animate-marquee-forward,
+  .animate-marquee-reverse {
+    animation: none !important;
+  }
+
+  *,
+  *::before,
+  *::after {
+    transition-duration: 0.01ms !important;
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+  }
+}
